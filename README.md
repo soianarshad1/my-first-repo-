@@ -1,33 +1,39 @@
-# Age Prediction using Machine Learning 🤖📈
+# Abalone Age Prediction using Machine Learning 🐚📊
 
-A Machine Learning project designed to predict a person's age using advanced data preprocessing, feature engineering, and regression/classification models.
-
----
-
-## 🎯 Overview
-
-This project focuses on building and training a Machine Learning model that estimates or predicts age based on given input features (such as facial image data, demographic data, or biological metrics). It demonstrates the end-to-end ML workflow from data cleaning to model deployment and performance evaluation.
+A Machine Learning regression project to predict the age of abalones based on their physical measurements. The age of an abalone is determined by cutting the shell through the cone, staining it, and counting the number of rings through a microscope—a task that can be automated using predictive modeling.
 
 ---
 
-## ✨ Key Features
+## 🎯 Project Overview
 
-* **Data Preprocessing**: Handling missing values, feature scaling, and normalization.
-* **Exploratory Data Analysis (EDA)**: Data visualization to understand feature distribution and correlation.
-* **Model Training & Evaluation**: Evaluated using metrics such as Mean Absolute Error (MAE), Root Mean Squared Error (RMSE), and R² Score.
-* **Machine Learning Algorithms**: Uses popular algorithms like Linear Regression, Random Forest, XGBoost, or Neural Networks.
+Predicting the exact age of abalones is labor-intensive and time-consuming. This project applies Machine Learning regression algorithms to physical measurements (such as length, diameter, weight, and shell measurements) to accurately predict the number of rings (where **Age = Rings + 1.5**).
+
+---
+
+## 📊 Dataset Features
+
+The dataset contains the following physical attributes:
+* **Sex**: M, F, and I (infant)
+* **Length**: Longest shell measurement (mm)
+* **Diameter**: Perpendicular to length (mm)
+* **Height**: With meat in shell (mm)
+* **Whole weight**: Total weight of abalone (grams)
+* **Shucked weight**: Weight of meat (grams)
+* **Viscera weight**: Gut weight after bleeding (grams)
+* **Shell weight**: After being dried (grams)
+* **Rings**: Target variable (Integer value + 1.5 gives the age in years)
 
 ---
 
 ## 🛠️ Tech Stack & Tools
 
-* **Programming Language**: Python
+* **Language**: Python 3.x
 * **Libraries**: Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn
-* **Environment**: Jupyter Notebook / Google Colab / Visual Studio Code
+* **Algorithms**: Linear Regression, Random Forest Regressor, XGBoost, Support Vector Regressor (SVR)
 
 ---
 
-## 🚀 How to Run the Project
+## 🚀 How to Run
 
 1. **Clone the repository:**
    ```bash
